@@ -23,7 +23,7 @@ Show your Chess.com game as a Discord Rich Presence activity. The project uses a
 
 Show the Discord profile activity during a game, including the game mode and Elo when available. Crop or blur private messages and unrelated server details.
 
-File: `screenshots/01-discord-activity.png`
+
 
 ![Discord activity during a Chess.com game](screenshots/01-discord-activity.png)
 
@@ -31,7 +31,7 @@ File: `screenshots/01-discord-activity.png`
 
 Show a Bullet or Blitz game page with the board and time control visible. Hide usernames or other account details if you prefer.
 
-File: `screenshots/02-chesscom-game.png`
+
 
 ![Chess.com game page with the board and time control](screenshots/02-chesscom-game.png)
 
@@ -39,7 +39,7 @@ File: `screenshots/02-chesscom-game.png`
 
 Show the Chess.com Discord RPC extension enabled in `edge://extensions`. Crop out unrelated extensions and personal browser information.
 
-File: `screenshots/03-edge-extension.png`
+
 
 ![Enabled browser extension in Edge](screenshots/03-edge-extension.png)
 
@@ -47,7 +47,7 @@ File: `screenshots/03-edge-extension.png`
 
 Show the green chess-knight icon and its menu in the Windows notification area. Include the server status and pause/resume options.
 
-File: `screenshots/04-system-tray-menu.png`
+
 
 ![Chess.com Discord RPC system tray menu](screenshots/04-system-tray-menu.png)
 
