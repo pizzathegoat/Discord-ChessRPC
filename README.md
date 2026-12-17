@@ -74,7 +74,7 @@ Show the green chess-knight icon and its menu in the Windows notification area. 
    npm start
    ```
 
-5. In Edge, open `edge://extensions` and enable **Developer mode**.
+5. In Edge or another browser , open `browsername://extensions` and enable **Developer mode**.
 6. Choose **Load unpacked** and select this repository's `extension` folder.
 7. Open a Chess.com game. Discord should show the activity while the bridge is running.
 
