@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Chess.com Discord RPC Bridge",
+  "version": "1.0.0",
+  "description": "Shows your current Chess.com game as a Discord activity.",
+  "permissions": [],
+  "host_permissions": [
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.chess.com/*",
+        "https://chess.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "minimum_chrome_version": "116"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "chess-com-discord-rpc-rebuild",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial Chess.com activity bridge for Discord",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --max-old-space-size=128 --optimize-for-size server.js",
+    "test": "node --check server.js && node --check extension/content.js && node --check extension/background.js"
+  },
+  "dependencies": {
+    "discord-rpc": "4.0.1",
+    "dotenv": "18.0.10",
+    "ws": "8.23.3"
+  }
+}
