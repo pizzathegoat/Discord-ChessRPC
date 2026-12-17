@@ -26,7 +26,7 @@ The official Discord and Chess.com marks above are shown unmodified to identify 
 
 ## Screenshots
 
-Save the images in the `screenshots/` folder with the filenames below. The images will appear here after you add them.
+
 
 ### Discord activity
 
