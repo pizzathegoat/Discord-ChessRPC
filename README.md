@@ -1,8 +1,17 @@
-# Chess.com Discord RPC
+<table border="0">
+  <tr>
+    <td align="center" valign="middle"><img src="assets/discord-symbol.svg" alt="Discord logo" width="48" height="36"></td>
+    <td align="center" valign="middle"><strong>×</strong></td>
+    <td align="center" valign="middle" bgcolor="#302E2B"><img src="assets/chesscom-logo.svg" alt="Chess.com logo" width="138"></td>
+    <td valign="middle"><h1>Chess.com Discord RPC</h1></td>
+  </tr>
+</table>
 
 Show your Chess.com game as a Discord Rich Presence activity. The project uses a small local Node.js bridge and a browser extension for Microsoft Edge or Chromium-based browsers.
 
 > Unofficial community project. It is not affiliated with or endorsed by Chess.com or Discord.
+
+The official Discord and Chess.com marks above are shown unmodified to identify the services this project integrates with. They remain the property of their respective owners.
 
 ## Features
 
@@ -17,13 +26,13 @@ Show your Chess.com game as a Discord Rich Presence activity. The project uses a
 
 ## Screenshots
 
-
+Save the images in the `screenshots/` folder with the filenames below. The images will appear here after you add them.
 
 ### Discord activity
 
 Show the Discord profile activity during a game, including the game mode and Elo when available. Crop or blur private messages and unrelated server details.
 
-
+File: `screenshots/01-discord-activity.png`
 
 ![Discord activity during a Chess.com game](screenshots/01-discord-activity.png)
 
@@ -31,23 +40,23 @@ Show the Discord profile activity during a game, including the game mode and Elo
 
 Show a Bullet or Blitz game page with the board and time control visible. Hide usernames or other account details if you prefer.
 
-
+File: `screenshots/02-chesscom-game.png`
 
 ![Chess.com game page with the board and time control](screenshots/02-chesscom-game.png)
 
 ### Browser extension
 
-Show the Chess.com Discord RPC extension enabled in `edge://extensions`. Crop out unrelated extensions and personal browser information.
+Show the Chess.com Discord RPC extension enabled in your browser's extension manager. Crop out unrelated extensions and personal browser information.
 
+File: `screenshots/03-browser-extension.png`
 
-
-![Enabled browser extension in Edge](screenshots/03-edge-extension.png)
+![Enabled browser extension](screenshots/03-browser-extension.png)
 
 ### System tray controls
 
 Show the green chess-knight icon and its menu in the Windows notification area. Include the server status and pause/resume options.
 
-
+File: `screenshots/04-system-tray-menu.png`
 
 ![Chess.com Discord RPC system tray menu](screenshots/04-system-tray-menu.png)
 
@@ -74,7 +83,7 @@ Show the green chess-knight icon and its menu in the Windows notification area. 
    npm start
    ```
 
-5. In Edge or another browser , open `browsername://extensions` and enable **Developer mode**.
+5. Open your browser's extension manager, such as `edge://extensions` in Edge or `chrome://extensions` in Chrome, and enable **Developer mode**.
 6. Choose **Load unpacked** and select this repository's `extension` folder.
 7. Open a Chess.com game. Discord should show the activity while the bridge is running.
 
