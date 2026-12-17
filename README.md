@@ -17,7 +17,7 @@ Show your Chess.com game as a Discord Rich Presence activity. The project uses a
 
 ## Screenshots
 
-Save the images in the `screenshots/` folder with the filenames below. The images will appear here after you add them.
+
 
 ### Discord activity
 
